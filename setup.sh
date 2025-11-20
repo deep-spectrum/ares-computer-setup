@@ -9,7 +9,7 @@ source ~/.bashrc
 git clone https://github.com/deep-spectrum/Ares-IQ.git ares-iq
 cd ares-iq
 git submodule update --init
-uv venv
-uv sync
+bash -lc "uv venv"
+bash -lc "uv sync"
 
 echo "Setup finished"
