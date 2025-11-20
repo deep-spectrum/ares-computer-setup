@@ -1,3 +1,5 @@
+#! /bin/bash
+
 sudo apt update
 sudo apt upgrade -y
 sudo apt install -y curl git cmake build-essential python3-dev libusb-1.0-0 libboost-all-dev
